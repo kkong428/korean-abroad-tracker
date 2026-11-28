@@ -1,27 +1,27 @@
 {
  "stoke": {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "time": "15:00",
   "tz": "0",
-  "opponent": "West Ham",
+  "opponent": "레인저스",
   "competition": "챔피언십",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "bayern": {
-  "date": "2026-11-28",
-  "time": "15:30",
+  "date": "2026-12-04",
+  "time": "20:30",
   "tz": "1",
-  "opponent": "HSV",
-  "competition": "분데스리가",
-  "homeAway": "away"
- },
- "mainz": {
-  "date": "2026-11-28",
-  "time": "15:30",
-  "tz": "1",
-  "opponent": "우니온 베를린",
+  "opponent": "SC Paderborn",
   "competition": "분데스리가",
   "homeAway": "home"
+ },
+ "mainz": {
+  "date": "2026-12-05",
+  "time": "15:30",
+  "tz": "1",
+  "opponent": "RB Leipzig",
+  "competition": "분데스리가",
+  "homeAway": "away"
  },
  "augsburg": {
   "date": "2026-11-29",
@@ -32,18 +32,18 @@
   "homeAway": "away"
  },
  "darmstadt": {
-  "date": "2026-11-27",
-  "time": "18:30",
+  "date": "2026-12-01",
+  "time": "20:45",
   "tz": "1",
-  "opponent": "Bochum",
-  "competition": "분데스리가2",
+  "opponent": "Borussia Mönchengladbach",
+  "competition": "DFB-Pokal",
   "homeAway": "away"
  },
  "atletico": {
-  "date": "2026-11-28",
-  "time": "18:30",
+  "date": "2026-12-02",
+  "time": "21:30",
   "tz": "1",
-  "opponent": "Elche",
+  "opponent": "Barça",
   "competition": "라리가",
   "homeAway": "away"
  },
@@ -64,12 +64,12 @@
   "homeAway": "away"
  },
  "brentford": {
-  "date": "2026-11-28",
-  "time": "15:00",
+  "date": "2026-12-02",
+  "time": "20:15",
   "tz": "0",
-  "opponent": "Man United",
+  "opponent": "Arsenal",
   "competition": "프리미어리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "swansea": {
   "date": "2026-11-29",
@@ -80,12 +80,12 @@
   "homeAway": "home"
  },
  "birmingham": {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "time": "15:00",
   "tz": "0",
-  "opponent": "Bolton",
+  "opponent": "Charlton",
   "competition": "챔피언십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "gladbach": {
   "date": "2026-12-05",
@@ -96,12 +96,12 @@
   "homeAway": "away"
  },
  "unionberlin": {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "time": "15:30",
   "tz": "1",
-  "opponent": "FSV 마인츠 05",
+  "opponent": "HSV",
   "competition": "분데스리가",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "nacional": {
   "date": "2026-12-05",
@@ -112,28 +112,28 @@
   "homeAway": "home"
  },
  "arouca": {
-  "date": "2026-11-28",
-  "time": "15:30",
-  "tz": "0",
-  "opponent": "Rio Ave",
-  "competition": "프리메이라리가",
-  "homeAway": "home"
- },
- "estrelaamadora": {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "time": "20:30",
   "tz": "0",
-  "opponent": "Vitória SC",
+  "opponent": "Braga",
   "competition": "프리메이라리가",
   "homeAway": "away"
  },
+ "estrelaamadora": {
+  "date": "2026-12-06",
+  "time": "15:30",
+  "tz": "0",
+  "opponent": "Gil Vicente",
+  "competition": "프리메이라리가",
+  "homeAway": "home"
+ },
  "rangers": {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "time": "15:00",
   "tz": "0",
-  "opponent": "Sheffield Utd",
+  "opponent": "스토크 시티",
   "competition": "챔피언십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "schalke": {
   "date": "2026-11-28",
@@ -248,12 +248,12 @@
   "homeAway": "home"
  },
  "alanyaspor": {
-  "date": "2026-11-27",
-  "time": "20:00",
+  "date": "2026-12-01",
+  "time": "18:00",
   "tz": "3",
-  "opponent": "Konyaspor",
-  "competition": "쉬페르리그",
-  "homeAway": "home"
+  "opponent": "Isparta 32 Spor",
+  "competition": "Turkish Cup",
+  "homeAway": "away"
  },
  "batman": {
   "date": "2026-11-28",
