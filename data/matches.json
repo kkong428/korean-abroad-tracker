@@ -144,12 +144,12 @@
   "homeAway": "home"
  },
  "magdeburg": {
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "time": "13:30",
   "tz": "1",
-  "opponent": "Energie Cottbus",
+  "opponent": "Wolfsburg",
   "competition": "분데스리가2",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "westerlo": {
   "date": "2026-12-04",
@@ -160,11 +160,11 @@
   "homeAway": "away"
  },
  "genk": {
-  "date": "2026-11-29",
-  "time": "13:30",
+  "date": "2026-12-05",
+  "time": "20:45",
   "tz": "1",
-  "opponent": "Sint-Truiden",
-  "competition": "프로리그",
+  "opponent": "Beerschot",
+  "competition": "Belgian Cup",
   "homeAway": "away"
  },
  "patroeisden": {
@@ -176,11 +176,11 @@
   "homeAway": "away"
  },
  "midtjylland": {
-  "date": "2026-11-29",
-  "time": "16:00",
+  "date": "2026-12-02",
+  "time": "19:30",
   "tz": "1",
   "opponent": "FC Copenhagen",
-  "competition": "수페르리가",
+  "competition": "Denmark DBU Pokalen",
   "homeAway": "away"
  },
  "grasshopper": {
@@ -200,36 +200,20 @@
   "homeAway": "away"
  },
  "celtic": {
-  "date": "2026-11-29",
-  "time": "15:00",
+  "date": "2026-12-02",
+  "time": "19:45",
   "tz": "0",
-  "opponent": "Heart of Midlothian",
+  "opponent": "Dundee",
   "competition": "프리미어십",
   "homeAway": "away"
  },
  "crvenazvezda": {
-  "date": "2026-11-29",
-  "time": "15:30",
+  "date": "2026-12-05",
+  "time": "16:00",
   "tz": "1",
-  "opponent": "Novi Pazar",
+  "opponent": "Železničar Pančevo",
   "competition": "수페르리가",
-  "homeAway": "away"
- },
- "lafc": {
-  "date": "2026-11-28",
-  "time": "17:30",
-  "tz": "-8",
-  "opponent": "St. Louis City SC",
-  "competition": "MLS",
   "homeAway": "home"
- },
- "stlouis": {
-  "date": "2026-11-28",
-  "time": "19:30",
-  "tz": "-6",
-  "opponent": "Los Angeles FC",
-  "competition": "MLS",
-  "homeAway": "away"
  },
  "karlsruhe": {
   "date": "2026-12-05",
