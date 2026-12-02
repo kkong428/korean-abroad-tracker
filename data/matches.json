@@ -32,20 +32,20 @@
   "homeAway": "home"
  },
  "darmstadt": {
-  "date": "2026-12-01",
-  "time": "20:45",
+  "date": "2026-12-06",
+  "time": "13:30",
   "tz": "1",
-  "opponent": "Borussia Mönchengladbach",
-  "competition": "DFB-Pokal",
-  "homeAway": "away"
+  "opponent": "Eintracht Braunschweig",
+  "competition": "분데스리가2",
+  "homeAway": "home"
  },
  "atletico": {
-  "date": "2026-12-02",
-  "time": "21:30",
+  "date": "2026-12-06",
+  "time": "21:00",
   "tz": "1",
-  "opponent": "Barça",
+  "opponent": "Real Betis",
   "competition": "라리가",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "porto": {
   "date": "2026-12-05",
@@ -64,10 +64,10 @@
   "homeAway": "away"
  },
  "brentford": {
-  "date": "2026-12-02",
-  "time": "20:15",
+  "date": "2026-12-05",
+  "time": "20:00",
   "tz": "0",
-  "opponent": "Arsenal",
+  "opponent": "Man City",
   "competition": "프리미어리그",
   "homeAway": "home"
  },
@@ -184,11 +184,11 @@
   "homeAway": "away"
  },
  "grasshopper": {
-  "date": "2026-12-01",
-  "time": "20:30",
+  "date": "2026-12-06",
+  "time": "16:30",
   "tz": "1",
-  "opponent": "Lausanne-Sport",
-  "competition": "Swiss Cup",
+  "opponent": "St. Gallen",
+  "competition": "슈퍼리그",
   "homeAway": "away"
  },
  "austriawien": {
@@ -232,11 +232,11 @@
   "homeAway": "home"
  },
  "alanyaspor": {
-  "date": "2026-12-01",
-  "time": "18:00",
+  "date": "2026-12-05",
+  "time": "16:00",
   "tz": "3",
-  "opponent": "Isparta 32 Spor",
-  "competition": "Turkish Cup",
+  "opponent": "Amed",
+  "competition": "쉬페르리그",
   "homeAway": "away"
  },
  "batman": {
