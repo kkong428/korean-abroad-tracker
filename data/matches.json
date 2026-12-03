@@ -176,12 +176,12 @@
   "homeAway": "away"
  },
  "midtjylland": {
-  "date": "2026-12-02",
-  "time": "19:30",
+  "date": "2026-12-06",
+  "time": "14:00",
   "tz": "1",
-  "opponent": "FC Copenhagen",
-  "competition": "Denmark DBU Pokalen",
-  "homeAway": "away"
+  "opponent": "Silkeborg IF",
+  "competition": "수페르리가",
+  "homeAway": "home"
  },
  "grasshopper": {
   "date": "2026-12-06",
@@ -200,12 +200,12 @@
   "homeAway": "away"
  },
  "celtic": {
-  "date": "2026-12-02",
-  "time": "19:45",
+  "date": "2026-12-05",
+  "time": "15:00",
   "tz": "0",
-  "opponent": "Dundee",
+  "opponent": "St Johnstone",
   "competition": "프리미어십",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "crvenazvezda": {
   "date": "2026-12-05",
@@ -240,11 +240,11 @@
   "homeAway": "away"
  },
  "batman": {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "time": "13:30",
   "tz": "3",
-  "opponent": "Malatya Yeşilyurtspor",
-  "competition": "Turkish Cup",
+  "opponent": "Ankara Keçiörengücü",
+  "competition": "TFF 1.리그",
   "homeAway": "home"
  },
  "lafc": {
