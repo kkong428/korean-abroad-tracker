@@ -8,11 +8,11 @@
   "homeAway": "home"
  },
  "bayern": {
-  "date": "2026-12-04",
-  "time": "20:30",
+  "date": "2026-12-08",
+  "time": "21:00",
   "tz": "1",
-  "opponent": "SC Paderborn",
-  "competition": "분데스리가",
+  "opponent": "Slavia Praha",
+  "competition": "UEFA 챔피언스리그",
   "homeAway": "home"
  },
  "mainz": {
@@ -245,22 +245,6 @@
   "tz": "3",
   "opponent": "Ankara Keçiörengücü",
   "competition": "TFF 1.리그",
-  "homeAway": "home"
- },
- "lafc": {
-  "date": "2026-12-02",
-  "time": "17:30",
-  "tz": "-8",
-  "opponent": "St. Louis City SC",
-  "competition": "MLS",
-  "homeAway": "away"
- },
- "stlouis": {
-  "date": "2026-12-02",
-  "time": "19:30",
-  "tz": "-6",
-  "opponent": "Los Angeles FC",
-  "competition": "MLS",
   "homeAway": "home"
  }
 }
