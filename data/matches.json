@@ -1,11 +1,11 @@
 {
  "stoke": {
-  "date": "2026-12-05",
-  "time": "15:00",
+  "date": "2026-12-09",
+  "time": "19:45",
   "tz": "0",
-  "opponent": "레인저스",
+  "opponent": "Lincoln City",
   "competition": "챔피언십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "bayern": {
   "date": "2026-12-08",
@@ -16,20 +16,20 @@
   "homeAway": "home"
  },
  "mainz": {
-  "date": "2026-12-05",
+  "date": "2026-12-13",
   "time": "15:30",
   "tz": "1",
-  "opponent": "RB Leipzig",
-  "competition": "분데스리가",
-  "homeAway": "away"
- },
- "augsburg": {
-  "date": "2026-12-05",
-  "time": "15:30",
-  "tz": "1",
-  "opponent": "1. FC Köln",
+  "opponent": "Freiburg",
   "competition": "분데스리가",
   "homeAway": "home"
+ },
+ "augsburg": {
+  "date": "2026-12-12",
+  "time": "15:30",
+  "tz": "1",
+  "opponent": "Dortmund",
+  "competition": "분데스리가",
+  "homeAway": "away"
  },
  "darmstadt": {
   "date": "2026-12-06",
@@ -48,11 +48,11 @@
   "homeAway": "home"
  },
  "porto": {
-  "date": "2026-12-05",
-  "time": "18:00",
+  "date": "2026-12-09",
+  "time": "20:00",
   "tz": "0",
-  "opponent": "Santa Clara",
-  "competition": "프리메이라리가",
+  "opponent": "Liverpool",
+  "competition": "UEFA 챔피언스리그",
   "homeAway": "away"
  },
  "clubbrugge": {
@@ -64,58 +64,58 @@
   "homeAway": "away"
  },
  "brentford": {
-  "date": "2026-12-05",
-  "time": "20:00",
-  "tz": "0",
-  "opponent": "Man City",
-  "competition": "프리미어리그",
-  "homeAway": "home"
- },
- "swansea": {
-  "date": "2026-12-05",
-  "time": "12:30",
-  "tz": "0",
-  "opponent": "Bristol City",
-  "competition": "챔피언십",
-  "homeAway": "away"
- },
- "birmingham": {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "time": "15:00",
   "tz": "0",
-  "opponent": "Charlton",
-  "competition": "챔피언십",
+  "opponent": "Fulham",
+  "competition": "프리미어리그",
   "homeAway": "away"
+ },
+ "swansea": {
+  "date": "2026-12-08",
+  "time": "19:45",
+  "tz": "0",
+  "opponent": "Bolton",
+  "competition": "챔피언십",
+  "homeAway": "home"
+ },
+ "birmingham": {
+  "date": "2026-12-08",
+  "time": "20:00",
+  "tz": "0",
+  "opponent": "Watford",
+  "competition": "챔피언십",
+  "homeAway": "home"
  },
  "gladbach": {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
+  "time": "18:30",
+  "tz": "1",
+  "opponent": "Frankfurt",
+  "competition": "분데스리가",
+  "homeAway": "home"
+ },
+ "unionberlin": {
+  "date": "2026-12-12",
   "time": "15:30",
   "tz": "1",
-  "opponent": "Leverkusen",
+  "opponent": "Stuttgart",
   "competition": "분데스리가",
   "homeAway": "away"
  },
- "unionberlin": {
-  "date": "2026-12-05",
-  "time": "15:30",
-  "tz": "1",
-  "opponent": "HSV",
-  "competition": "분데스리가",
-  "homeAway": "home"
- },
  "nacional": {
-  "date": "2026-12-05",
+  "date": "2026-12-13",
   "time": "15:30",
   "tz": "0",
-  "opponent": "SL Benfica",
+  "opponent": "Casa Pia",
   "competition": "프리메이라리가",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "arouca": {
-  "date": "2026-12-05",
-  "time": "20:30",
+  "date": "2026-12-11",
+  "time": "20:15",
   "tz": "0",
-  "opponent": "Braga",
+  "opponent": "Acad. Viseu",
   "competition": "프리메이라리가",
   "homeAway": "away"
  },
@@ -128,12 +128,12 @@
   "homeAway": "home"
  },
  "rangers": {
-  "date": "2026-12-05",
-  "time": "15:00",
+  "date": "2026-12-08",
+  "time": "19:45",
   "tz": "0",
-  "opponent": "스토크 시티",
+  "opponent": "Wolverhampton",
   "competition": "챔피언십",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "schalke": {
   "date": "2026-12-06",
@@ -152,11 +152,11 @@
   "homeAway": "away"
  },
  "westerlo": {
-  "date": "2026-12-04",
-  "time": "21:00",
+  "date": "2026-12-13",
+  "time": "16:00",
   "tz": "1",
-  "opponent": "Union Saint-Gilloise",
-  "competition": "Belgian Cup",
+  "opponent": "Club Brugge",
+  "competition": "프로리그",
   "homeAway": "away"
  },
  "genk": {
@@ -246,5 +246,13 @@
   "opponent": "Ankara Keçiörengücü",
   "competition": "TFF 1.리그",
   "homeAway": "home"
+ },
+ "stlouis": {
+  "date": "2026-12-06",
+  "time": "14:30",
+  "tz": "-6",
+  "opponent": "FC Dallas",
+  "competition": "MLS",
+  "homeAway": "away"
  }
 }
