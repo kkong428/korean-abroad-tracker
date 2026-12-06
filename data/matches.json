@@ -40,12 +40,12 @@
   "homeAway": "home"
  },
  "atletico": {
-  "date": "2026-12-06",
+  "date": "2026-12-09",
   "time": "21:00",
   "tz": "1",
-  "opponent": "Real Betis",
-  "competition": "라리가",
-  "homeAway": "home"
+  "opponent": "PSV",
+  "competition": "UEFA 챔피언스리그",
+  "homeAway": "away"
  },
  "porto": {
   "date": "2026-12-09",
@@ -120,12 +120,12 @@
   "homeAway": "away"
  },
  "estrelaamadora": {
-  "date": "2026-12-06",
-  "time": "15:30",
+  "date": "2026-12-13",
+  "time": "20:30",
   "tz": "0",
-  "opponent": "Gil Vicente",
+  "opponent": "FC 포르투",
   "competition": "프리메이라리가",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "rangers": {
   "date": "2026-12-08",
@@ -160,12 +160,12 @@
   "homeAway": "away"
  },
  "genk": {
-  "date": "2026-12-05",
+  "date": "2026-12-11",
   "time": "20:45",
   "tz": "1",
-  "opponent": "Beerschot",
-  "competition": "Belgian Cup",
-  "homeAway": "away"
+  "opponent": "Oud-Heverlee Leuven",
+  "competition": "프로리그",
+  "homeAway": "home"
  },
  "patroeisden": {
   "date": "2026-12-12",
@@ -200,28 +200,28 @@
   "homeAway": "away"
  },
  "celtic": {
-  "date": "2026-12-05",
-  "time": "15:00",
+  "date": "2026-12-10",
+  "time": "17:45",
   "tz": "0",
-  "opponent": "St Johnstone",
-  "competition": "프리미어십",
-  "homeAway": "home"
+  "opponent": "Omonia Nicosia",
+  "competition": "UEFA 유로파리그",
+  "homeAway": "away"
  },
  "crvenazvezda": {
-  "date": "2026-12-05",
-  "time": "16:00",
+  "date": "2026-12-10",
+  "time": "18:45",
   "tz": "1",
-  "opponent": "Železničar Pančevo",
-  "competition": "수페르리가",
-  "homeAway": "home"
+  "opponent": "Iberia 1999",
+  "competition": "UEFA 컨퍼런스리그",
+  "homeAway": "away"
  },
  "karlsruhe": {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "time": "13:00",
   "tz": "1",
-  "opponent": "Holstein Kiel",
+  "opponent": "Eintracht Braunschweig",
   "competition": "분데스리가2",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "besiktas": {
   "date": "2026-12-06",
@@ -232,12 +232,12 @@
   "homeAway": "home"
  },
  "alanyaspor": {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "time": "16:00",
   "tz": "3",
-  "opponent": "Amed",
+  "opponent": "Samsunspor",
   "competition": "쉬페르리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "batman": {
   "date": "2026-12-06",
