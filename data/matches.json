@@ -8,12 +8,12 @@
   "homeAway": "away"
  },
  "bayern": {
-  "date": "2026-12-08",
-  "time": "21:00",
+  "date": "2026-12-13",
+  "time": "17:30",
   "tz": "1",
-  "opponent": "Slavia Praha",
-  "competition": "UEFA 챔피언스리그",
-  "homeAway": "home"
+  "opponent": "Hoffenheim",
+  "competition": "분데스리가",
+  "homeAway": "away"
  },
  "mainz": {
   "date": "2026-12-13",
@@ -56,10 +56,10 @@
   "homeAway": "away"
  },
  "clubbrugge": {
-  "date": "2026-12-08",
+  "date": "2027-01-19",
   "time": "21:00",
   "tz": "1",
-  "opponent": "Napoli",
+  "opponent": "Stuttgart",
   "competition": "UEFA 챔피언스리그",
   "homeAway": "away"
  },
