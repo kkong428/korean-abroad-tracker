@@ -1,11 +1,11 @@
 {
  "stoke": {
-  "date": "2026-12-09",
-  "time": "19:45",
+  "date": "2026-12-12",
+  "time": "12:30",
   "tz": "0",
-  "opponent": "Lincoln City",
+  "opponent": "West Brom",
   "competition": "챔피언십",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "bayern": {
   "date": "2026-12-13",
@@ -40,20 +40,20 @@
   "homeAway": "away"
  },
  "atletico": {
-  "date": "2026-12-09",
-  "time": "21:00",
+  "date": "2026-12-13",
+  "time": "14:00",
   "tz": "1",
-  "opponent": "PSV",
-  "competition": "UEFA 챔피언스리그",
-  "homeAway": "away"
+  "opponent": "Valencia",
+  "competition": "라리가",
+  "homeAway": "home"
  },
  "porto": {
-  "date": "2026-12-09",
-  "time": "20:00",
+  "date": "2026-12-13",
+  "time": "20:30",
   "tz": "0",
-  "opponent": "Liverpool",
-  "competition": "UEFA 챔피언스리그",
-  "homeAway": "away"
+  "opponent": "에스트렐라 아마도라",
+  "competition": "프리메이라리가",
+  "homeAway": "home"
  },
  "clubbrugge": {
   "date": "2027-01-19",
@@ -72,20 +72,20 @@
   "homeAway": "away"
  },
  "swansea": {
-  "date": "2026-12-08",
-  "time": "19:45",
+  "date": "2026-12-12",
+  "time": "15:00",
   "tz": "0",
-  "opponent": "Bolton",
+  "opponent": "Charlton",
   "competition": "챔피언십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "birmingham": {
-  "date": "2026-12-08",
-  "time": "20:00",
+  "date": "2026-12-12",
+  "time": "15:00",
   "tz": "0",
-  "opponent": "Watford",
+  "opponent": "Portsmouth",
   "competition": "챔피언십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "gladbach": {
   "date": "2026-12-12",
@@ -128,10 +128,10 @@
   "homeAway": "away"
  },
  "rangers": {
-  "date": "2026-12-08",
-  "time": "19:45",
+  "date": "2026-12-12",
+  "time": "12:30",
   "tz": "0",
-  "opponent": "Wolverhampton",
+  "opponent": "Watford",
   "competition": "챔피언십",
   "homeAway": "home"
  },
