@@ -8,18 +8,18 @@
   "homeAway": "away"
  },
  "bayern": {
-  "date": "2026-12-13",
-  "time": "17:30",
+  "date": "2026-12-18",
+  "time": "20:30",
   "tz": "1",
-  "opponent": "Hoffenheim",
+  "opponent": "Bremen",
   "competition": "분데스리가",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "mainz": {
-  "date": "2026-12-13",
+  "date": "2026-12-19",
   "time": "15:30",
   "tz": "1",
-  "opponent": "Freiburg",
+  "opponent": "1. FC Köln",
   "competition": "분데스리가",
   "homeAway": "home"
  },
@@ -32,28 +32,28 @@
   "homeAway": "home"
  },
  "darmstadt": {
-  "date": "2026-12-12",
-  "time": "13:00",
+  "date": "2026-12-20",
+  "time": "13:30",
   "tz": "1",
-  "opponent": "Hertha",
+  "opponent": "Greuther Fürth",
   "competition": "분데스리가2",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "atletico": {
-  "date": "2026-12-13",
-  "time": "14:00",
+  "date": "2026-12-20",
+  "time": "16:15",
   "tz": "1",
-  "opponent": "Valencia",
+  "opponent": "Celta",
   "competition": "라리가",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "porto": {
-  "date": "2026-12-13",
-  "time": "20:30",
+  "date": "2026-12-21",
+  "time": "20:45",
   "tz": "0",
-  "opponent": "에스트렐라 아마도라",
+  "opponent": "Famalicão",
   "competition": "프리메이라리가",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "clubbrugge": {
   "date": "2027-01-19",
@@ -104,12 +104,12 @@
   "homeAway": "home"
  },
  "nacional": {
-  "date": "2026-12-13",
+  "date": "2026-12-20",
   "time": "15:30",
   "tz": "0",
-  "opponent": "Casa Pia",
+  "opponent": "Moreirense",
   "competition": "프리메이라리가",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "arouca": {
   "date": "2026-12-19",
@@ -120,12 +120,12 @@
   "homeAway": "home"
  },
  "estrelaamadora": {
-  "date": "2026-12-13",
-  "time": "20:30",
+  "date": "2026-12-20",
+  "time": "18:00",
   "tz": "0",
-  "opponent": "FC 포르투",
+  "opponent": "Marítimo",
   "competition": "프리메이라리가",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "rangers": {
   "date": "2026-12-19",
@@ -168,12 +168,12 @@
   "homeAway": "away"
  },
  "patroeisden": {
-  "date": "2026-12-12",
+  "date": "2026-12-18",
   "time": "20:00",
   "tz": "1",
-  "opponent": "Francs Borains",
+  "opponent": "Virton",
   "competition": "챌린저 프로리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "midtjylland": {
   "date": "2026-12-13",
@@ -184,12 +184,12 @@
   "homeAway": "home"
  },
  "grasshopper": {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "time": "18:00",
   "tz": "1",
-  "opponent": "Zürich",
+  "opponent": "Luzern",
   "competition": "슈퍼리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "austriawien": {
   "date": "2026-12-13",
@@ -216,12 +216,12 @@
   "homeAway": "home"
  },
  "karlsruhe": {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "time": "13:00",
   "tz": "1",
-  "opponent": "Eintracht Braunschweig",
+  "opponent": "Dynamo Dresden",
   "competition": "분데스리가2",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "besiktas": {
   "date": "2026-12-14",
@@ -232,12 +232,12 @@
   "homeAway": "away"
  },
  "alanyaspor": {
-  "date": "2026-12-12",
-  "time": "16:00",
+  "date": "2026-12-19",
+  "time": "19:00",
   "tz": "3",
-  "opponent": "Samsunspor",
+  "opponent": "Galatasaray",
   "competition": "쉬페르리그",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "batman": {
   "date": "2026-12-13",
