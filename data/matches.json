@@ -152,12 +152,12 @@
   "homeAway": "away"
  },
  "westerlo": {
-  "date": "2026-12-13",
-  "time": "16:00",
+  "date": "2026-12-20",
+  "time": "19:15",
   "tz": "1",
-  "opponent": "Club Brugge",
+  "opponent": "Gent",
   "competition": "프로리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "genk": {
   "date": "2026-12-19",
@@ -176,11 +176,11 @@
   "homeAway": "home"
  },
  "midtjylland": {
-  "date": "2026-12-13",
-  "time": "18:00",
+  "date": "2026-12-17",
+  "time": "21:00",
   "tz": "1",
-  "opponent": "FC Copenhagen",
-  "competition": "Denmark DBU Pokalen",
+  "opponent": "Hajduk Split",
+  "competition": "UEFA 컨퍼런스리그",
   "homeAway": "home"
  },
  "grasshopper": {
@@ -192,20 +192,20 @@
   "homeAway": "home"
  },
  "austriawien": {
-  "date": "2026-12-13",
+  "date": "2027-01-23",
   "time": "17:00",
   "tz": "1",
-  "opponent": "LASK",
+  "opponent": "Grazer AK",
   "competition": "오스트리아 분데스리가",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "celtic": {
-  "date": "2026-12-13",
-  "time": "15:00",
+  "date": "2026-12-20",
+  "time": "12:00",
   "tz": "0",
-  "opponent": "Hibernian",
+  "opponent": "Aberdeen",
   "competition": "프리미어십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "crvenazvezda": {
   "date": "2026-12-17",
@@ -240,20 +240,20 @@
   "homeAway": "away"
  },
  "batman": {
-  "date": "2026-12-13",
-  "time": "16:00",
+  "date": "2026-12-20",
+  "time": "20:00",
   "tz": "3",
-  "opponent": "Ümraniyespor",
+  "opponent": "Antalyaspor",
   "competition": "TFF 1.리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "stlouis": {
-  "date": "2026-12-12",
-  "time": "20:00",
-  "tz": "-6",
-  "opponent": "Vancouver Whitecaps",
-  "competition": "MLS",
-  "homeAway": "away"
+  "date": "2027-08-03",
+  "time": "15:00",
+  "tz": "-5",
+  "opponent": "León",
+  "competition": "Leagues Cup",
+  "homeAway": "home"
  },
  "lafc": {
   "date": "2027-08-03",
