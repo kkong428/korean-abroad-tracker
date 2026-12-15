@@ -224,12 +224,12 @@
   "homeAway": "home"
  },
  "besiktas": {
-  "date": "2026-12-14",
-  "time": "20:00",
+  "date": "2026-12-20",
+  "time": "19:00",
   "tz": "3",
-  "opponent": "Gaziantep",
+  "opponent": "Rizespor",
   "competition": "쉬페르리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "alanyaspor": {
   "date": "2026-12-19",
