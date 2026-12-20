@@ -40,10 +40,10 @@
   "homeAway": "home"
  },
  "atletico": {
-  "date": "2026-12-20",
-  "time": "16:15",
+  "date": "2027-01-02",
+  "time": "14:00",
   "tz": "1",
-  "opponent": "Celta",
+  "opponent": "Rayo Vallecano",
   "competition": "라리가",
   "homeAway": "away"
  },
@@ -88,28 +88,28 @@
   "homeAway": "away"
  },
  "gladbach": {
-  "date": "2026-12-20",
-  "time": "19:30",
+  "date": "2027-01-09",
+  "time": "18:30",
   "tz": "1",
-  "opponent": "Schalke",
+  "opponent": "바이에른 뮌헨",
+  "competition": "분데스리가",
+  "homeAway": "home"
+ },
+ "unionberlin": {
+  "date": "2027-01-10",
+  "time": "15:30",
+  "tz": "1",
+  "opponent": "Bremen",
   "competition": "분데스리가",
   "homeAway": "away"
  },
- "unionberlin": {
-  "date": "2026-12-20",
-  "time": "17:30",
-  "tz": "1",
-  "opponent": "Hoffenheim",
-  "competition": "분데스리가",
-  "homeAway": "home"
- },
  "nacional": {
-  "date": "2026-12-20",
-  "time": "15:30",
+  "date": "2026-12-28",
+  "time": "20:45",
   "tz": "0",
-  "opponent": "Moreirense",
+  "opponent": "FC 포르투",
   "competition": "프리메이라리가",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "arouca": {
   "date": "2026-12-28",
@@ -120,12 +120,12 @@
   "homeAway": "away"
  },
  "estrelaamadora": {
-  "date": "2026-12-20",
-  "time": "18:00",
+  "date": "2026-12-27",
+  "time": "15:30",
   "tz": "0",
-  "opponent": "Marítimo",
+  "opponent": "Santa Clara",
   "competition": "프리메이라리가",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "rangers": {
   "date": "2026-12-26",
@@ -144,12 +144,12 @@
   "homeAway": "home"
  },
  "magdeburg": {
-  "date": "2026-12-19",
-  "time": "20:30",
+  "date": "2027-01-16",
+  "time": "13:00",
   "tz": "1",
-  "opponent": "Bochum",
+  "opponent": "Heidenheim",
   "competition": "분데스리가2",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "westerlo": {
   "date": "2026-12-20",
@@ -160,12 +160,12 @@
   "homeAway": "home"
  },
  "genk": {
-  "date": "2026-12-19",
-  "time": "20:45",
+  "date": "2026-12-27",
+  "time": "16:00",
   "tz": "1",
-  "opponent": "Charleroi",
+  "opponent": "Lommel",
   "competition": "프로리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "patroeisden": {
   "date": "2027-01-16",
@@ -184,12 +184,12 @@
   "homeAway": "away"
  },
  "grasshopper": {
-  "date": "2026-12-19",
-  "time": "18:00",
+  "date": "2027-01-17",
+  "time": "16:30",
   "tz": "1",
-  "opponent": "Luzern",
+  "opponent": "Sion",
   "competition": "슈퍼리그",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "austriawien": {
   "date": "2027-01-23",
@@ -216,12 +216,12 @@
   "homeAway": "away"
  },
  "karlsruhe": {
-  "date": "2026-12-19",
-  "time": "13:00",
+  "date": "2027-01-15",
+  "time": "18:30",
   "tz": "1",
-  "opponent": "Dynamo Dresden",
+  "opponent": "Greuther Fürth",
   "competition": "분데스리가2",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "besiktas": {
   "date": "2026-12-20",
@@ -232,18 +232,18 @@
   "homeAway": "home"
  },
  "alanyaspor": {
-  "date": "2026-12-19",
+  "date": "2026-12-23",
   "time": "19:00",
   "tz": "3",
-  "opponent": "Galatasaray",
-  "competition": "쉬페르리그",
-  "homeAway": "away"
+  "opponent": "1461 Trabzon",
+  "competition": "Turkish Cup",
+  "homeAway": "home"
  },
  "batman": {
-  "date": "2026-12-19",
-  "time": "13:30",
+  "date": "2027-01-10",
+  "time": "20:00",
   "tz": "3",
-  "opponent": "Antalyaspor",
+  "opponent": "Pendikspor",
   "competition": "TFF 1.리그",
   "homeAway": "home"
  },
