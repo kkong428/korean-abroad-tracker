@@ -224,16 +224,16 @@
   "homeAway": "away"
  },
  "besiktas": {
-  "date": "2026-12-24",
-  "time": "20:30",
+  "date": "2027-01-17",
+  "time": "19:00",
   "tz": "3",
-  "opponent": "Eskişehirspor",
-  "competition": "Turkish Cup",
-  "homeAway": "home"
+  "opponent": "Göztepe",
+  "competition": "쉬페르리그",
+  "homeAway": "away"
  },
  "alanyaspor": {
   "date": "2027-01-17",
-  "time": "15:00",
+  "time": "16:00",
   "tz": "3",
   "opponent": "İstanbul Başakşehir",
   "competition": "쉬페르리그",
