@@ -248,11 +248,11 @@
   "homeAway": "home"
  },
  "stlouis": {
-  "date": "2027-08-03",
+  "date": "2027-02-02",
   "time": "15:00",
-  "tz": "-5",
-  "opponent": "León",
-  "competition": "Leagues Cup",
+  "tz": "-6",
+  "opponent": "Motagua",
+  "competition": "CONCACAF Champions Cup",
   "homeAway": "home"
  },
  "lafc": {
