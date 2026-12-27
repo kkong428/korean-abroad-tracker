@@ -1,11 +1,11 @@
 {
  "stoke": {
-  "date": "2026-12-26",
-  "time": "15:00",
+  "date": "2026-12-29",
+  "time": "19:45",
   "tz": "0",
-  "opponent": "Wrexham",
+  "opponent": "Bristol City",
   "competition": "챔피언십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "bayern": {
   "date": "2027-01-09",
@@ -64,28 +64,28 @@
   "homeAway": "away"
  },
  "brentford": {
-  "date": "2026-12-26",
-  "time": "15:00",
+  "date": "2026-12-30",
+  "time": "19:30",
   "tz": "0",
-  "opponent": "Ipswich Town",
+  "opponent": "Coventry City",
   "competition": "프리미어리그",
   "homeAway": "away"
  },
  "swansea": {
-  "date": "2026-12-26",
-  "time": "15:00",
+  "date": "2026-12-29",
+  "time": "19:45",
   "tz": "0",
-  "opponent": "Wolverhampton",
+  "opponent": "레인저스",
   "competition": "챔피언십",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "birmingham": {
-  "date": "2026-12-26",
-  "time": "15:00",
+  "date": "2026-12-29",
+  "time": "20:00",
   "tz": "0",
-  "opponent": "Blackburn",
+  "opponent": "Cardiff",
   "competition": "챔피언십",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "gladbach": {
   "date": "2027-01-09",
@@ -128,12 +128,12 @@
   "homeAway": "away"
  },
  "rangers": {
-  "date": "2026-12-26",
-  "time": "15:00",
+  "date": "2026-12-29",
+  "time": "19:45",
   "tz": "0",
-  "opponent": "Bristol City",
+  "opponent": "스완지 시티",
   "competition": "챔피언십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "schalke": {
   "date": "2027-01-09",
@@ -152,12 +152,12 @@
   "homeAway": "home"
  },
  "westerlo": {
-  "date": "2026-12-26",
-  "time": "18:15",
+  "date": "2027-01-16",
+  "time": "20:45",
   "tz": "1",
-  "opponent": "Oud-Heverlee Leuven",
+  "opponent": "Kortrijk",
   "competition": "프로리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "genk": {
   "date": "2026-12-27",
@@ -200,12 +200,12 @@
   "homeAway": "home"
  },
  "celtic": {
-  "date": "2026-12-26",
-  "time": "15:00",
+  "date": "2026-12-30",
+  "time": "19:45",
   "tz": "0",
-  "opponent": "Motherwell",
+  "opponent": "Dundee United",
   "competition": "프리미어십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "crvenazvezda": {
   "date": "2027-02-06",
@@ -256,19 +256,19 @@
   "homeAway": "home"
  },
  "lafc": {
-  "date": "2027-08-03",
-  "time": "13:00",
-  "tz": "-7",
-  "opponent": "Pumas UNAM",
-  "competition": "Leagues Cup",
-  "homeAway": "away"
+  "date": "2027-02-21",
+  "time": "16:00",
+  "tz": "-8",
+  "opponent": "San Diego FC",
+  "competition": "MLS",
+  "homeAway": "home"
  },
  "seattle": {
-  "date": "2027-08-05",
-  "time": "13:00",
-  "tz": "-7",
-  "opponent": "Atlas",
-  "competition": "Leagues Cup",
-  "homeAway": "away"
+  "date": "2027-02-21",
+  "time": "14:00",
+  "tz": "-8",
+  "opponent": "Real Salt Lake",
+  "competition": "MLS",
+  "homeAway": "home"
  }
 }
