@@ -1,9 +1,9 @@
 {
  "stoke": {
-  "date": "2026-12-29",
-  "time": "19:45",
+  "date": "2027-01-01",
+  "time": "15:00",
   "tz": "0",
-  "opponent": "Bristol City",
+  "opponent": "West Brom",
   "competition": "챔피언십",
   "homeAway": "away"
  },
@@ -56,11 +56,11 @@
   "homeAway": "away"
  },
  "clubbrugge": {
-  "date": "2027-01-15",
-  "time": "20:45",
+  "date": "2027-01-19",
+  "time": "21:00",
   "tz": "1",
-  "opponent": "Beveren",
-  "competition": "프로리그",
+  "opponent": "Stuttgart",
+  "competition": "UEFA 챔피언스리그",
   "homeAway": "away"
  },
  "brentford": {
@@ -72,18 +72,18 @@
   "homeAway": "away"
  },
  "swansea": {
-  "date": "2026-12-29",
-  "time": "19:45",
+  "date": "2027-01-01",
+  "time": "15:00",
   "tz": "0",
-  "opponent": "레인저스",
+  "opponent": "Charlton",
   "competition": "챔피언십",
   "homeAway": "home"
  },
  "birmingham": {
-  "date": "2026-12-29",
-  "time": "20:00",
+  "date": "2027-01-01",
+  "time": "15:00",
   "tz": "0",
-  "opponent": "Cardiff",
+  "opponent": "Portsmouth",
   "competition": "챔피언십",
   "homeAway": "home"
  },
@@ -128,10 +128,10 @@
   "homeAway": "home"
  },
  "rangers": {
-  "date": "2026-12-29",
-  "time": "19:45",
+  "date": "2027-01-01",
+  "time": "15:00",
   "tz": "0",
-  "opponent": "스완지 시티",
+  "opponent": "Watford",
   "competition": "챔피언십",
   "homeAway": "away"
  },
