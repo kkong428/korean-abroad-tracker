@@ -64,12 +64,12 @@
   "homeAway": "away"
  },
  "brentford": {
-  "date": "2026-12-30",
-  "time": "19:30",
+  "date": "2027-01-02",
+  "time": "15:00",
   "tz": "0",
-  "opponent": "Coventry City",
+  "opponent": "Crystal Palace",
   "competition": "프리미어리그",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "swansea": {
   "date": "2027-01-01",
@@ -200,10 +200,10 @@
   "homeAway": "home"
  },
  "celtic": {
-  "date": "2026-12-30",
-  "time": "19:45",
+  "date": "2027-01-03",
+  "time": "12:00",
   "tz": "0",
-  "opponent": "Dundee United",
+  "opponent": "Rangers",
   "competition": "프리미어십",
   "homeAway": "away"
  },
