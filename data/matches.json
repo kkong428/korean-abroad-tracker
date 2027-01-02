@@ -1,11 +1,11 @@
 {
  "stoke": {
-  "date": "2027-01-01",
-  "time": "15:00",
+  "date": "2027-01-16",
+  "time": "12:30",
   "tz": "0",
-  "opponent": "West Brom",
+  "opponent": "Derby County",
   "competition": "챔피언십",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "bayern": {
   "date": "2027-01-09",
@@ -72,20 +72,20 @@
   "homeAway": "home"
  },
  "swansea": {
-  "date": "2027-01-01",
-  "time": "15:00",
+  "date": "2027-01-15",
+  "time": "20:00",
   "tz": "0",
-  "opponent": "Charlton",
+  "opponent": "West Ham",
   "competition": "챔피언십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "birmingham": {
-  "date": "2027-01-01",
-  "time": "15:00",
+  "date": "2027-01-16",
+  "time": "12:30",
   "tz": "0",
-  "opponent": "Portsmouth",
+  "opponent": "레인저스",
   "competition": "챔피언십",
-  "homeAway": "home"
+  "homeAway": "away"
  },
  "gladbach": {
   "date": "2027-01-09",
@@ -128,12 +128,12 @@
   "homeAway": "home"
  },
  "rangers": {
-  "date": "2027-01-01",
-  "time": "15:00",
+  "date": "2027-01-16",
+  "time": "12:30",
   "tz": "0",
-  "opponent": "Watford",
+  "opponent": "버밍엄 시티",
   "competition": "챔피언십",
-  "homeAway": "away"
+  "homeAway": "home"
  },
  "schalke": {
   "date": "2027-01-09",
@@ -192,8 +192,8 @@
   "homeAway": "away"
  },
  "austriawien": {
-  "date": "2027-01-23",
-  "time": "17:00",
+  "date": "2027-01-22",
+  "time": "19:30",
   "tz": "1",
   "opponent": "Grazer AK",
   "competition": "오스트리아 분데스리가",
